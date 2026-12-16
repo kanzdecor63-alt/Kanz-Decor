@@ -1,0 +1,1250 @@
+[
+ {
+  "file": "kanz-01.webp",
+  "name": "Hand-Painted Wooden Box",
+  "category": "Hand-Painted",
+  "description": "Colourful floral box for keepsakes, jewellery and gifting",
+  "visible": true,
+  "extra": [
+   "kanz-01-2.webp",
+   "kanz-01-3.webp",
+   "kanz-01-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-02.webp",
+  "name": "Hand-Painted Serving Tray",
+  "category": "Hand-Painted",
+  "description": "Painted tray for coffee tables, dressing tables and entertaining",
+  "visible": true,
+  "extra": [
+   "kanz-02-2.webp",
+   "kanz-02-3.webp",
+   "kanz-02-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-03.webp",
+  "name": "Wooden Compartment Storage Box",
+  "category": "Carved Wood",
+  "description": "Compartment box for tea, accessories and keepsakes",
+  "visible": true,
+  "extra": [
+   "kanz-03-2.webp",
+   "kanz-03-3.webp",
+   "kanz-03-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-04.webp",
+  "name": "Hand-Painted Candle Holders",
+  "category": "Hand-Painted",
+  "description": "Tabletop and shelf decoration",
+  "visible": true,
+  "extra": [
+   "kanz-04-2.webp",
+   "kanz-04-3.webp",
+   "kanz-04-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-05.webp",
+  "name": "Decorative Hand-Painted Plates",
+  "category": "Hand-Painted",
+  "description": "Floral plates for decorative wall displays",
+  "visible": true,
+  "extra": [
+   "kanz-05-2.webp",
+   "kanz-05-3.webp",
+   "kanz-05-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-06.webp",
+  "name": "Carved Wooden Tissue Box Cover",
+  "category": "Carved Wood",
+  "description": "A useful tabletop accessory",
+  "visible": true,
+  "extra": [
+   "kanz-06-2.webp",
+   "kanz-06-3.webp",
+   "kanz-06-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-07.webp",
+  "name": "Carved Wooden Photo Frame",
+  "category": "Carved Wood",
+  "description": "Family photos and gifting",
+  "visible": true,
+  "extra": [
+   "kanz-07-2.webp",
+   "kanz-07-3.webp",
+   "kanz-07-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-08.webp",
+  "name": "Decorative Wooden Table Lamp",
+  "category": "Carved Wood",
+  "description": "For living rooms and bedrooms",
+  "visible": true,
+  "extra": [
+   "kanz-08-2.webp",
+   "kanz-08-3.webp",
+   "kanz-08-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-09.webp",
+  "name": "Carved Wooden Wall Shelf",
+  "category": "Carved Wood",
+  "description": "Display and storage",
+  "visible": true,
+  "extra": [
+   "kanz-09-2.webp",
+   "kanz-09-3.webp",
+   "kanz-09-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-10.webp",
+  "name": "Painted Wooden Bowl",
+  "category": "Hand-Painted",
+  "description": "Coffee-table styling and small-item storage",
+  "visible": true,
+  "extra": [
+   "kanz-10-2.webp",
+   "kanz-10-3.webp",
+   "kanz-10-4.webp"
+  ]
+ },
+ {
+  "file": "kanz-11.webp",
+  "name": "Hand-Painted Wooden Coaster Set",
+  "category": "Hand-Painted",
+  "description": "Coasters with holder for everyday dining and host gifts",
+  "visible": true,
+  "extra": [
+   "kanz-11-2.webp",
+   "kanz-11-3.webp",
+   "kanz-11-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-01.webp",
+  "name": "Small Arcade Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H · Interior dimensions: 7.125\" W, 3.125\" D, 2\" H. Material: Ochre and grey lacquer · Pink lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-01-2.webp",
+   "lacquer-01-3.webp",
+   "lacquer-01-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-02.webp",
+  "name": "Medium Arcade Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H · Interior dimensions: 9.125\" W, 5.125\" D, 2.5\" H. Material: Blue and grey lacquer · Red lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-02-2.webp",
+   "lacquer-02-3.webp",
+   "lacquer-02-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-03.webp",
+  "name": "Large Arcade Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H · Interior dimensions: 11.125\" W, 7.125\" D, 2.375\" H. Material: Mint, grey, and black lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-03-2.webp",
+   "lacquer-03-3.webp",
+   "lacquer-03-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-04.webp",
+  "name": "Small Basketweave Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H · Interior dimensions: 7.125\" W, 3.125\" D, 2\" H. Material: Multi color lacquer box · Navy velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-04-2.webp",
+   "lacquer-04-3.webp",
+   "lacquer-04-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-05.webp",
+  "name": "Medium Basketweave Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H · Interior dimensions: 9.13\" W, 5.13\" D, 2.5\" H. Material: Multi color lacquer box · Navy velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-05-2.webp",
+   "lacquer-05-3.webp",
+   "lacquer-05-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-06.webp",
+  "name": "Large Basketweave Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H · Interior dimensions: 11.125\" W, 7.125\" D, 2.375\" H. Material: Multi color lacquer box · Navy velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-06-2.webp",
+   "lacquer-06-3.webp",
+   "lacquer-06-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-07.webp",
+  "name": "Small Botanist Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H · Interior dimensions: 7.125\" W, 3.125\" D, 2\" H. Material: Peacock blue lacquer with navy trim · Peacock velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-07-2.webp",
+   "lacquer-07-3.webp",
+   "lacquer-07-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-08.webp",
+  "name": "Medium Botanist Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H · Interior dimensions: 9.125\" W, 5.125\" D, 2.5\" H. Material: Peacock blue lacquer with navy trim · Peacock velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-08-2.webp",
+   "lacquer-08-3.webp",
+   "lacquer-08-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-09.webp",
+  "name": "Large Botanist Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H · Interior dimensions: 11.125\" W, 7.125\" D, 2.375\" H. Material: Peacock blue lacquer with navy trim · Peacock velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-09-2.webp",
+   "lacquer-09-3.webp",
+   "lacquer-09-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-10.webp",
+  "name": "Eden Small Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H. Material: Multi color lacquer box · Navy velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-10-2.webp",
+   "lacquer-10-3.webp",
+   "lacquer-10-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-11.webp",
+  "name": "Small Eden Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H · Interior dimensions: 7.125\" W, 3.125\" D, 2\" H. Material: Orange, black, and white lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-11-2.webp",
+   "lacquer-11-3.webp",
+   "lacquer-11-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-12.webp",
+  "name": "Eden Medium Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H. Material: Multi color lacquer box · Navy velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-12-2.webp",
+   "lacquer-12-3.webp",
+   "lacquer-12-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-13.webp",
+  "name": "Medium Eden Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H · Interior dimensions: 9.125\" W, 5.125\" D, 2.5\" H. Material: Orange, black, and white lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-13-2.webp",
+   "lacquer-13-3.webp",
+   "lacquer-13-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-14.webp",
+  "name": "Eden Large Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H. Material: Multi color lacquer box · Navy velvet lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-14-2.webp",
+   "lacquer-14-3.webp",
+   "lacquer-14-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-15.webp",
+  "name": "Large Eden Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H · Interior dimensions: 11.125\" W, 7.125\" D, 2.375\" H. Material: Orange, black, and white lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-15-2.webp",
+   "lacquer-15-3.webp",
+   "lacquer-15-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-16.webp",
+  "name": "Labyrinth Small Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H. Material: Multi color lacquer box · Navy velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-16-2.webp",
+   "lacquer-16-3.webp",
+   "lacquer-16-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-17.webp",
+  "name": "Labyrinth Large Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H. Material: Multi color lacquer box · Navy velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-17-2.webp",
+   "lacquer-17-3.webp",
+   "lacquer-17-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-18.webp",
+  "name": "Small Op Art Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H · Interior dimensions: 7.125\" W, 3.125\" D, 2\" H. Material: Black and white lacquer · Black lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-18-2.webp",
+   "lacquer-18-3.webp",
+   "lacquer-18-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-19.webp",
+  "name": "Medium Op Art Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H · Interior dimensions: 9.125\" W, 5.125\" D, 2.5\" H. Material: Black and white lacquer · Black lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-19-2.webp",
+   "lacquer-19-3.webp",
+   "lacquer-19-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-20.webp",
+  "name": "Large Op Art Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H · Interior dimensions: 11.125\" W, 7.125\" D, 2.375\" H. Material: Black and white lacquer · Black lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-20-2.webp",
+   "lacquer-20-3.webp",
+   "lacquer-20-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-21.webp",
+  "name": "Rita Small Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H. Material: High-gloss lacquer box · Brown velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-21-2.webp",
+   "lacquer-21-3.webp",
+   "lacquer-21-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-22.webp",
+  "name": "Rita Medium Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H. Material: High-gloss lacquer box · Brown velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-22-2.webp",
+   "lacquer-22-3.webp",
+   "lacquer-22-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-23.webp",
+  "name": "Rita Large Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H. Material: High-gloss lacquer box · Brown velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-23-2.webp",
+   "lacquer-23-3.webp",
+   "lacquer-23-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-24.webp",
+  "name": "Small Sorrento Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 8\" W, 4\" D, 2.5\" H · Interior dimensions: 7.125\" W, 3.125\" D, 2\" H. Material: Blue and white lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-24-2.webp",
+   "lacquer-24-3.webp",
+   "lacquer-24-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-25.webp",
+  "name": "Medium Sorrento Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 10\" W, 6\" D, 3\" H · Interior dimensions: 9.125\" W, 5.125\" D, 2.5\" H. Material: Blue and white lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-25-2.webp",
+   "lacquer-25-3.webp",
+   "lacquer-25-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-26.webp",
+  "name": "Large Sorrento Lacquer Box",
+  "category": "Lacquer",
+  "description": "Lacquer decorative box. Size: 12\" W, 8\" D, 3\" H · Interior dimensions: 11.125\" W, 7.125\" D, 2.375\" H. Material: Blue and white lacquer · Navy lining.",
+  "visible": false,
+  "extra": [
+   "lacquer-26-2.webp",
+   "lacquer-26-3.webp",
+   "lacquer-26-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-27.webp",
+  "name": "Basketweave Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25\" W, 7.25\" D, 2.5\" H. Material: Multi-color lacquer box fixed with our signature hexagonal brass key plate · Blue velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-27-2.webp",
+   "lacquer-27-3.webp",
+   "lacquer-27-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-28.webp",
+  "name": "Eden Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25\" W, 7.25\" D, 2.5\" H. Material: Orange lacquer box with navy trim fixed with our signature hexagonal brass key plate · Navy velvet-lined interior · Key with tassel included.",
+  "visible": false,
+  "extra": [
+   "lacquer-28-2.webp",
+   "lacquer-28-3.webp",
+   "lacquer-28-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-29.webp",
+  "name": "Eden Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25\" W, 7.25\" D, 2.5\" H. Material: Multi-color lacquer box with our signature hexagonal brass key plate · Navy velvet-lined interior · Key with tassel included.",
+  "visible": false,
+  "extra": [
+   "lacquer-29-2.webp",
+   "lacquer-29-3.webp",
+   "lacquer-29-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-30.webp",
+  "name": "Le Wink Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25\" W, 7.25\" D, 2.5\" H. Material: Ice blue lacquer box with black trim fixed with our signature hexagonal brass key plate · Lavender velvet-lined interior · Key with tassel included.",
+  "visible": false,
+  "extra": [
+   "lacquer-30-2.webp",
+   "lacquer-30-3.webp",
+   "lacquer-30-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-31.webp",
+  "name": "Sorrento Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25” W, 7.25” D, 2.5” H. Material: Multi-color lacquer box fixed with our signature hexagonal brass key plate · Navy velvet-lined interior · Key with tassel included.",
+  "visible": false,
+  "extra": [
+   "lacquer-31-2.webp",
+   "lacquer-31-3.webp",
+   "lacquer-31-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-32.webp",
+  "name": "Tiger Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25\" W, 7.25\" D, 2.5\" H. Material: Multi-color lacquer box fixed with our signature hexagonal brass key plate · Lavender velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-32-2.webp",
+   "lacquer-32-3.webp",
+   "lacquer-32-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-33.webp",
+  "name": "Zebra Lacquer Jewelry Box",
+  "category": "Lacquer",
+  "description": "Lacquer jewelry box. Size: 11.25\" W, 7.25\" D, 2.5\" H. Material: Multi-color lacquer box fixed with our signature hexagonal brass key plate · Brown velvet-lined interior.",
+  "visible": false,
+  "extra": [
+   "lacquer-33-2.webp",
+   "lacquer-33-3.webp",
+   "lacquer-33-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-34.webp",
+  "name": "Basketweave Lacquer Tray",
+  "category": "Lacquer",
+  "description": "Lacquer decorative tray. Size: 17\" W, 14\" D, 2\" H. Material: Lacquer tray with high-gloss, hand-polished finish.",
+  "visible": false,
+  "extra": [
+   "lacquer-34-2.webp",
+   "lacquer-34-3.webp",
+   "lacquer-34-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-35.webp",
+  "name": "Eden Lacquer Tray",
+  "category": "Lacquer",
+  "description": "Lacquer decorative tray. Size: 17” W, 14” D, 2” H. Material: Lacquer tray with high-gloss, hand-polished finish.",
+  "visible": false,
+  "extra": [
+   "lacquer-35-2.webp",
+   "lacquer-35-3.webp",
+   "lacquer-35-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-36.webp",
+  "name": "Labyrinth Lacquer Tray",
+  "category": "Lacquer",
+  "description": "Lacquer decorative tray. Size: 17” W, 14” D, 2” H. Material: Lacquer tray with high-gloss, hand-polished finish.",
+  "visible": false,
+  "extra": [
+   "lacquer-36-2.webp",
+   "lacquer-36-3.webp",
+   "lacquer-36-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-37.webp",
+  "name": "Rita Lacquer Tray",
+  "category": "Lacquer",
+  "description": "Lacquer decorative tray. Size: 17\" W, 14\" D, 2\" H. Material: Lacquer tray with high-gloss, hand-polished finish.",
+  "visible": false,
+  "extra": [
+   "lacquer-37-2.webp",
+   "lacquer-37-3.webp",
+   "lacquer-37-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-38.webp",
+  "name": "Zebra Lacquer Tray",
+  "category": "Lacquer",
+  "description": "Lacquer decorative tray. Size: 17\" W, 14\" D, 2\" H. Material: Lacquer tray with high-gloss, hand-polished finish.",
+  "visible": false,
+  "extra": [
+   "lacquer-38-2.webp",
+   "lacquer-38-3.webp",
+   "lacquer-38-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-39.webp",
+  "name": "Eden Lacquer 4 x 6 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 5\" L, 8.50\" W, 0.75\" D · Holds a 4 x 6 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-39-2.webp",
+   "lacquer-39-3.webp",
+   "lacquer-39-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-40.webp",
+  "name": "Eden Lacquer 5 x 7 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 8.25\" L, 10\" W, 0.75\" D · Holds a 5 x 7 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-40-2.webp",
+   "lacquer-40-3.webp",
+   "lacquer-40-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-41.webp",
+  "name": "Rita Lacquer 4 x 6 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 5\" L, 8.50\" W, 0.75\" D · Holds a 4 x 6 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-41-2.webp",
+   "lacquer-41-3.webp",
+   "lacquer-41-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-42.webp",
+  "name": "Rita Lacquer 5 x 7 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 8.25\" L, 10\" W, 0.75\" D · Holds a 5 x 7 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-42-2.webp",
+   "lacquer-42-3.webp",
+   "lacquer-42-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-43.webp",
+  "name": "Saville Lacquer 4 x 6 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 5\" L, 8.50\" W, 0.75\" D · Holds a 4 x 6 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-43-2.webp",
+   "lacquer-43-3.webp",
+   "lacquer-43-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-44.webp",
+  "name": "Saville Lacquer 5 x 7 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 8.25\" L, 10\" W, 0.75\" D Holds a 5 x 7 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-44-2.webp",
+   "lacquer-44-3.webp",
+   "lacquer-44-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-45.webp",
+  "name": "Sorrento Lacquer 5 x 7 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 8.25\" L, 10\" W, 0.75\" D · Holds a 5 x 7 photograph. Material: Solid polished lacquer.",
+  "visible": false,
+  "extra": [
+   "lacquer-45-2.webp",
+   "lacquer-45-3.webp",
+   "lacquer-45-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-46.webp",
+  "name": "Turner 4 x 6 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 5\" L, 9\" W, 0.75\" D · Holds a 4 x 6 photograph. Material: Sky lacquer frame with polished brass details.",
+  "visible": false,
+  "extra": [
+   "lacquer-46-2.webp",
+   "lacquer-46-3.webp",
+   "lacquer-46-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-47.webp",
+  "name": "Turner 5 x 7 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 8\" L, 10\" W, 0.75\" D · Holds a 5 x 7 photograph. Material: Sky lacquer frame with polished brass details.",
+  "visible": false,
+  "extra": [
+   "lacquer-47-2.webp",
+   "lacquer-47-3.webp",
+   "lacquer-47-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-48.webp",
+  "name": "Turner 8 x 10 Frame",
+  "category": "Lacquer",
+  "description": "Lacquer picture frame. Size: 11\" L, 13\" W, 0.75\" D · Holds an 8 x 10 photograph. Material: Sky lacquer frame with polished brass details.",
+  "visible": false,
+  "extra": [
+   "lacquer-48-2.webp",
+   "lacquer-48-3.webp",
+   "lacquer-48-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-49.webp",
+  "name": "Riviera Ripple Mirror",
+  "category": "Lacquer",
+  "description": "Lacquer mirror. Size: 23\" W, 30.25\" H, 2\" D. Material: Natural reed coated with a satin matte lacquer to enhance natural coloring.",
+  "visible": false,
+  "extra": [
+   "lacquer-49-2.webp",
+   "lacquer-49-3.webp",
+   "lacquer-49-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-50.webp",
+  "name": "Trousdale Mirror",
+  "category": "Lacquer",
+  "description": "Lacquer mirror. Size: 30\" W, 1.5\" D, 42\" H. Material: Lacquered faux grasscloth with lacqueured ivory accents.",
+  "visible": false,
+  "extra": [
+   "lacquer-50-2.webp",
+   "lacquer-50-3.webp",
+   "lacquer-50-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-51.webp",
+  "name": "Basketweave Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-51-2.webp",
+   "lacquer-51-3.webp",
+   "lacquer-51-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-52.webp",
+  "name": "Eden Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-52-2.webp",
+   "lacquer-52-3.webp",
+   "lacquer-52-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-54.webp",
+  "name": "Leopard Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-54-2.webp",
+   "lacquer-54-3.webp",
+   "lacquer-54-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-55.webp",
+  "name": "Op Art Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-55-2.webp",
+   "lacquer-55-3.webp",
+   "lacquer-55-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-56.webp",
+  "name": "Rita Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-56-2.webp",
+   "lacquer-56-3.webp",
+   "lacquer-56-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-57.webp",
+  "name": "Saville Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-57-2.webp",
+   "lacquer-57-3.webp",
+   "lacquer-57-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-58.webp",
+  "name": "Soleil Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-58-2.webp",
+   "lacquer-58-3.webp",
+   "lacquer-58-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-59.webp",
+  "name": "Sorrento Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-59-2.webp",
+   "lacquer-59-3.webp",
+   "lacquer-59-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-60.webp",
+  "name": "Zebra Backgammon Set",
+  "category": "Lacquer",
+  "description": "Lacquer backgammon set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H · Closed: 18.5\" W, 11.25\" L, 4.5\" H. Material: High-gloss lacquer box with velvet liner · Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-60-2.webp",
+   "lacquer-60-3.webp",
+   "lacquer-60-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-61.webp",
+  "name": "Basketweave Lacquer Card Set",
+  "category": "Lacquer",
+  "description": "Lacquer playing card set. Size: 6\" W, 4.25\" L, 1.25\" H. Material: High-gloss lacquer box with printed graphic.",
+  "visible": false,
+  "extra": [
+   "lacquer-61-2.webp",
+   "lacquer-61-3.webp",
+   "lacquer-61-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-62.webp",
+  "name": "Eden Lacquer Card Set",
+  "category": "Lacquer",
+  "description": "Lacquer playing card set. Size: 6\" W, 4.25\" L, 1.25\" H. Material: High-gloss lacquer box with printed graphic.",
+  "visible": false,
+  "extra": [
+   "lacquer-62-2.webp",
+   "lacquer-62-3.webp",
+   "lacquer-62-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-63.webp",
+  "name": "Leopard Lacquer Card Set",
+  "category": "Lacquer",
+  "description": "Lacquer playing card set. Size: 6” W, 4.25” L, 1.25” H. Material: High-gloss lacquer box with printed graphic.",
+  "visible": false,
+  "extra": [
+   "lacquer-63-2.webp",
+   "lacquer-63-3.webp",
+   "lacquer-63-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-64.webp",
+  "name": "Op Art Lacquer Card Set",
+  "category": "Lacquer",
+  "description": "Lacquer playing card set. Size: 6\" W, 4.25\" L, 1.25\" H. Material: High-gloss lacquer box with printed graphic.",
+  "visible": false,
+  "extra": [
+   "lacquer-64-2.webp",
+   "lacquer-64-3.webp",
+   "lacquer-64-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-65.webp",
+  "name": "Zebras Lacquer Card Set",
+  "category": "Lacquer",
+  "description": "Lacquer playing card set. Size: 6\" W, 4.25\" L, 1.25\" H. Material: High-gloss lacquer box with printed graphic.",
+  "visible": false,
+  "extra": [
+   "lacquer-65-2.webp",
+   "lacquer-65-3.webp",
+   "lacquer-65-4.webp"
+  ]
+ },
+ {
+  "file": "lacquer-66.webp",
+  "name": "Op Art Mahjong Set",
+  "category": "Lacquer",
+  "description": "Lacquer mahjong set. Size: Open: 18.5\" W, 22.5\" L, 2.25\" H Closed: 18.5\" W, 11.25\" L, 4.5\" H Individual tile dimensions: 1.25”L, 1.32”H, 0.91”D. Material: High-gloss lacquer box with velvet liner Solid acrylic pieces.",
+  "visible": false,
+  "extra": [
+   "lacquer-66-2.webp",
+   "lacquer-66-3.webp",
+   "lacquer-66-4.webp"
+  ]
+ },
+ {
+  "file": "val-ramekins.webp",
+  "name": "Heart-Shaped Ramekins",
+  "category": "Faith & Seasonal",
+  "description": "Valentine’s tableware. Made of stoneware.",
+  "visible": false,
+  "extra": [
+   "val-ramekins-2.webp",
+   "val-ramekins-3.webp",
+   "val-ramekins-4.webp"
+  ]
+ },
+ {
+  "file": "val-bow-mug.webp",
+  "name": "Bow Heart Mug",
+  "category": "Faith & Seasonal",
+  "description": "Valentine’s mug with a pink bow and heart print.",
+  "visible": false,
+  "extra": [
+   "val-bow-mug-2.webp",
+   "val-bow-mug-3.webp",
+   "val-bow-mug-4.webp"
+  ]
+ },
+ {
+  "file": "val-bow-cushion.webp",
+  "name": "Red Bow Cushion",
+  "category": "Faith & Seasonal",
+  "description": "Oversized plush bow cushion for the sofa. Made of plush fabric.",
+  "visible": false,
+  "extra": [
+   "val-bow-cushion-2.webp",
+   "val-bow-cushion-3.webp",
+   "val-bow-cushion-4.webp"
+  ]
+ },
+ {
+  "file": "val-heart-coupes.webp",
+  "name": "Heart Coupe Glasses",
+  "category": "Faith & Seasonal",
+  "description": "Pink heart-shaped coupe glasses with gold rim. Made of glass.",
+  "visible": false,
+  "extra": [
+   "val-heart-coupes-2.webp",
+   "val-heart-coupes-3.webp",
+   "val-heart-coupes-4.webp"
+  ]
+ },
+ {
+  "file": "val-bow-candlesticks.webp",
+  "name": "Pink Bow Candlesticks",
+  "category": "Faith & Seasonal",
+  "description": "Candlesticks with bow detail for Valentine’s styling. Made of glass-look material.",
+  "visible": false,
+  "extra": [
+   "val-bow-candlesticks-2.webp",
+   "val-bow-candlesticks-3.webp",
+   "val-bow-candlesticks-4.webp"
+  ]
+ },
+ {
+  "file": "val-amour-heart.webp",
+  "name": "Ceramic Amour Heart",
+  "category": "Faith & Seasonal",
+  "description": "Decorative heart with roses and the word “amour”. Made of ceramic (clay).",
+  "visible": false,
+  "extra": [
+   "val-amour-heart-2.webp",
+   "val-amour-heart-3.webp",
+   "val-amour-heart-4.webp"
+  ]
+ },
+ {
+  "file": "val-velvet-frame.webp",
+  "name": "Velvet Heart Photo Frame",
+  "category": "Faith & Seasonal",
+  "description": "Heart-shaped velvet photo frame. Made of velvet.",
+  "visible": false,
+  "extra": [
+   "val-velvet-frame-2.webp",
+   "val-velvet-frame-3.webp",
+   "val-velvet-frame-4.webp"
+  ]
+ },
+ {
+  "file": "val-cherub-plates.webp",
+  "name": "Cherub Side Plates",
+  "category": "Faith & Seasonal",
+  "description": "Fine china plates with a pale pink cherub. Made of fine china and ceramic.",
+  "visible": false,
+  "extra": [
+   "val-cherub-plates-2.webp",
+   "val-cherub-plates-3.webp",
+   "val-cherub-plates-4.webp"
+  ]
+ },
+ {
+  "file": "hal-hologram-mirror.webp",
+  "name": "Hologram Mirror",
+  "category": "Faith & Seasonal",
+  "description": "Arched wall mirror that shows a ghost or skeleton when lit. Made of mirror glass with LED lights.",
+  "visible": false,
+  "extra": [
+   "hal-hologram-mirror-2.webp",
+   "hal-hologram-mirror-3.webp",
+   "hal-hologram-mirror-4.webp"
+  ]
+ },
+ {
+  "file": "hal-cathedral.webp",
+  "name": "Cathedral-Style Halloween Decor",
+  "category": "Faith & Seasonal",
+  "description": "Gothic candlesticks and skull pieces for a haunted-chapel look.",
+  "visible": false,
+  "extra": [
+   "hal-cathedral-2.webp",
+   "hal-cathedral-3.webp",
+   "hal-cathedral-4.webp"
+  ]
+ },
+ {
+  "file": "hal-eyeball-vase.webp",
+  "name": "Eyeball Vase",
+  "category": "Faith & Seasonal",
+  "description": "Ceramic vase styled with eyeball stems. Made of ceramic.",
+  "visible": false,
+  "extra": [
+   "hal-eyeball-vase-2.webp",
+   "hal-eyeball-vase-3.webp",
+   "hal-eyeball-vase-4.webp"
+  ]
+ },
+ {
+  "file": "hal-snake-candles.webp",
+  "name": "Snake-Wrapped Candles",
+  "category": "Faith & Seasonal",
+  "description": "Tall candles with snake detail for candle holders.",
+  "visible": false,
+  "extra": [
+   "hal-snake-candles-2.webp",
+   "hal-snake-candles-3.webp",
+   "hal-snake-candles-4.webp"
+  ]
+ },
+ {
+  "file": "hal-terracotta-pumpkins.webp",
+  "name": "Terracotta Pumpkins",
+  "category": "Faith & Seasonal",
+  "description": "Matte clay-look jack-o-lanterns. Made of terracotta (clay).",
+  "visible": false,
+  "extra": [
+   "hal-terracotta-pumpkins-2.webp",
+   "hal-terracotta-pumpkins-3.webp",
+   "hal-terracotta-pumpkins-4.webp"
+  ]
+ },
+ {
+  "file": "hal-pink-skeleton-art.webp",
+  "name": "Pink Skeleton Wall Art",
+  "category": "Faith & Seasonal",
+  "description": "Bubblegum-pink Halloween wall art.",
+  "visible": false,
+  "extra": [
+   "hal-pink-skeleton-art-2.webp",
+   "hal-pink-skeleton-art-3.webp",
+   "hal-pink-skeleton-art-4.webp"
+  ]
+ },
+ {
+  "file": "hal-glassware.webp",
+  "name": "Halloween Glassware",
+  "category": "Faith & Seasonal",
+  "description": "Drinking glasses with ghost, bat or skull motifs. Made of glass.",
+  "visible": false,
+  "extra": [
+   "hal-glassware-2.webp",
+   "hal-glassware-3.webp",
+   "hal-glassware-4.webp"
+  ]
+ },
+ {
+  "file": "hal-bat-wreath.webp",
+  "name": "Metal Bat Wreath",
+  "category": "Faith & Seasonal",
+  "description": "Wreath of bats for mantels and walls. Made of metal.",
+  "visible": false,
+  "extra": [
+   "hal-bat-wreath-2.webp",
+   "hal-bat-wreath-3.webp",
+   "hal-bat-wreath-4.webp"
+  ]
+ },
+ {
+  "file": "hal-skeleton-pillow.webp",
+  "name": "Skeleton Character Pillow",
+  "category": "Faith & Seasonal",
+  "description": "Character-shaped pillow. Made of boucle, velvet or sherpa fabric.",
+  "visible": false,
+  "extra": [
+   "hal-skeleton-pillow-2.webp",
+   "hal-skeleton-pillow-3.webp",
+   "hal-skeleton-pillow-4.webp"
+  ]
+ },
+ {
+  "file": "hal-light-pumpkins.webp",
+  "name": "Hanging Light-Up Pumpkins",
+  "category": "Faith & Seasonal",
+  "description": "Light-up hanging pumpkin decor.",
+  "visible": false,
+  "extra": [
+   "hal-light-pumpkins-2.webp",
+   "hal-light-pumpkins-3.webp",
+   "hal-light-pumpkins-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-honeycomb.webp",
+  "name": "Honeycomb Christmas Decorations",
+  "category": "Faith & Seasonal",
+  "description": "Big effect, little effort. Usually made of paper.",
+  "visible": false,
+  "extra": [
+   "xmas-honeycomb-2.webp",
+   "xmas-honeycomb-3.webp",
+   "xmas-honeycomb-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-candy-cane.webp",
+  "name": "Candy Cane Glass Baubles",
+  "category": "Faith & Seasonal",
+  "description": "Nostalgic sweet-themed baubles. Made of glass.",
+  "visible": false,
+  "extra": [
+   "xmas-candy-cane-2.webp",
+   "xmas-candy-cane-3.webp",
+   "xmas-candy-cane-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-glitter-baubles.webp",
+  "name": "Retro Glitter Baubles",
+  "category": "Faith & Seasonal",
+  "description": "Bold, colourful retro-style baubles. Made of glass with glitter decoration.",
+  "visible": false,
+  "extra": [
+   "xmas-glitter-baubles-2.webp",
+   "xmas-glitter-baubles-3.webp",
+   "xmas-glitter-baubles-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-sprinkle-baubles.webp",
+  "name": "Sprinkle-Style Baubles",
+  "category": "Faith & Seasonal",
+  "description": "Colourful sprinkle-design baubles.",
+  "visible": false,
+  "extra": [
+   "xmas-sprinkle-baubles-2.webp",
+   "xmas-sprinkle-baubles-3.webp",
+   "xmas-sprinkle-baubles-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-wood-trees.webp",
+  "name": "Wooden Tabletop Christmas Trees",
+  "category": "Faith & Seasonal",
+  "description": "Tabletop trees for the whole Advent season. Made of wood, lacquered white or red.",
+  "visible": false,
+  "extra": [
+   "xmas-wood-trees-2.webp",
+   "xmas-wood-trees-3.webp",
+   "xmas-wood-trees-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-knit-figures.webp",
+  "name": "Wool & Knit Christmas Figures",
+  "category": "Faith & Seasonal",
+  "description": "Angels, elves and gnomes. Made of wool and knitted fabric.",
+  "visible": false,
+  "extra": [
+   "xmas-knit-figures-2.webp",
+   "xmas-knit-figures-3.webp",
+   "xmas-knit-figures-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-beeswax.webp",
+  "name": "Beeswax Pillar Candles",
+  "category": "Faith & Seasonal",
+  "description": "Traditional candles with a natural scent. Made of natural beeswax.",
+  "visible": false,
+  "extra": [
+   "xmas-beeswax-2.webp",
+   "xmas-beeswax-3.webp",
+   "xmas-beeswax-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-led-candles.webp",
+  "name": "Wetlook LED Candles",
+  "category": "Faith & Seasonal",
+  "description": "Realistic flameless candles. LED with lacquer coating.",
+  "visible": false,
+  "extra": [
+   "xmas-led-candles-2.webp",
+   "xmas-led-candles-3.webp",
+   "xmas-led-candles-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-gift-wrap.webp",
+  "name": "Sustainable Gift Wrap",
+  "category": "Faith & Seasonal",
+  "description": "Textured festive papers. Made of recycled, sugarcane or grass paper.",
+  "visible": false,
+  "extra": [
+   "xmas-gift-wrap-2.webp",
+   "xmas-gift-wrap-3.webp",
+   "xmas-gift-wrap-4.webp"
+  ]
+ },
+ {
+  "file": "xmas-ribbons.webp",
+  "name": "Festive Ribbons",
+  "category": "Faith & Seasonal",
+  "description": "Fabric and curly ribbons for gifting. Made of fabric.",
+  "visible": false,
+  "extra": [
+   "xmas-ribbons-2.webp",
+   "xmas-ribbons-3.webp",
+   "xmas-ribbons-4.webp"
+  ]
+ }
+]
