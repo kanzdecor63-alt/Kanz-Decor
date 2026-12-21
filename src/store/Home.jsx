@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SiteHeader } from './Layout';
-import Contact from './Contact';
 import ProductCard from './ProductCard';
 import { useProducts } from './products';
 import { WA_LINK } from './config';
@@ -127,4 +126,4 @@ function HomeProducts() {
   );
 }
 
-export default function Home() { return <><Hero /><BestSellers /><HomeProducts /><Contact /></>; }
+export default function Home() { return <><Hero /><BestSellers /><HomeProducts /></>; }

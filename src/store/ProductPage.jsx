@@ -4,12 +4,32 @@ import { SiteHeader } from './Layout';
 import ProductCard, { Tile } from './ProductCard';
 import { useProducts } from './products';
 import { rupee, wa } from './config';
+import { useCompare } from './compareContext';
+import { useShop } from './shopContext';
+import { useAuth } from './auth';
 
 export default function ProductPage() {
   const { key } = useParams();
   const { products, loading } = useProducts();
   const product = products.find((p) => p.key === key);
   const [active, setActive] = useState(0);
+  const { has, toggle, full } = useCompare();
+  const { addToCart, qtyOf, inWish, toggleWish } = useShop();
+  const { user, ready, openAuth } = useAuth();
+  // After a visitor has looked at 3 different products, invite them to create an account (dismissible; not shown again for 24 hours).
+  useEffect(() => {
+    if (!product || !ready || user) return;
+    try {
+      const seen = new Set(JSON.parse(sessionStorage.getItem('kanz-viewed') || '[]'));
+      seen.add(product.key);
+      sessionStorage.setItem('kanz-viewed', JSON.stringify([...seen]));
+      const snoozed = Number(localStorage.getItem('kanz-auth-snooze') || 0);
+      if (seen.size >= 3 && Date.now() - snoozed > 24 * 3600 * 1000) {
+        const t = setTimeout(() => openAuth('browse'), 1200);
+        return () => clearTimeout(t);
+      }
+    } catch { /* storage unavailable: skip the prompt */ }
+  }, [product?.key, ready, user]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => setActive(0), [key]);
   useEffect(() => { document.title = product ? `${product.name} — Kanz Decor` : 'Kanz Decor'; }, [product]);
 
@@ -73,9 +93,17 @@ export default function ProductPage() {
               <div className="my-6 h-px w-16 bg-golddk" />
               <h2 className="font-sans text-xs font-semibold tracking-[.2em] text-cocoa">DESCRIPTION</h2>
               <p className="mt-3 whitespace-pre-line font-serif text-xl leading-relaxed text-cocoa/85">{product.description || 'Contact us for more details about this piece.'}</p>
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
+                <button type="button" onClick={() => addToCart(product.key)} className="rounded-full bg-cocoa px-8 py-3.5 font-sans text-sm font-semibold tracking-wide text-white transition hover:bg-golddk">{qtyOf(product.key) ? `Add another (in cart: ${qtyOf(product.key)})` : 'Add to cart'}</button>
+                {qtyOf(product.key) > 0 && <Link to="/cart" className="font-sans text-sm font-semibold text-golddk underline">View cart →</Link>}
+                <button type="button" onClick={() => toggleWish(product.key)} aria-pressed={inWish(product.key)} className={'rounded-full border px-6 py-3.5 font-sans text-sm font-semibold tracking-wide transition ' + (inWish(product.key) ? 'border-red-600 text-red-600' : 'border-golddk text-golddk hover:bg-white/60')}>{inWish(product.key) ? '♥ Saved to wishlist' : '♡ Save to wishlist'}</button>
+              </div>
+              <div className="mt-4 flex flex-wrap gap-4">
                 <a href={wa(product.name)} target="_blank" rel="noopener" className="rounded-full bg-gradient-to-r from-golddk to-gold px-8 py-3.5 font-sans text-sm font-semibold tracking-wide text-white shadow-lg shadow-gold/30">Enquire on WhatsApp</a>
-                <Link to={`/?product=${encodeURIComponent(product.name)}#contact`} className="rounded-full border border-golddk px-8 py-3.5 font-sans text-sm font-semibold tracking-wide text-golddk hover:bg-white/60">Send an enquiry</Link>
+                <Link to={`/contact?product=${encodeURIComponent(product.name)}`} className="rounded-full border border-golddk px-8 py-3.5 font-sans text-sm font-semibold tracking-wide text-golddk hover:bg-white/60">Send an enquiry</Link>
+                {has(product.key)
+                  ? <Link to="/compare" className="rounded-full bg-golddk px-8 py-3.5 font-sans text-sm font-semibold tracking-wide text-white">✓ In compare · View</Link>
+                  : <button type="button" onClick={() => toggle(product.key)} disabled={full} title={full ? 'Compare list is full (4)' : ''} className="rounded-full border border-golddk px-8 py-3.5 font-sans text-sm font-semibold tracking-wide text-golddk hover:bg-white/60 disabled:opacity-40">+ Add to compare</button>}
               </div>
             </div>
           </div>

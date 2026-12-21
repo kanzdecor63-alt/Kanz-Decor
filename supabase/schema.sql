@@ -6,7 +6,7 @@ create table if not exists public.profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   email text,
   full_name text,
-  role text not null default 'staff' check (role in ('admin','staff')),
+  role text not null default 'customer' check (role in ('admin','staff','customer')),
   created_at timestamptz not null default now()
 );
 
@@ -95,7 +95,7 @@ returns trigger language plpgsql security definer set search_path = public
 as $$
 begin
   insert into public.profiles (id, email, full_name, role)
-  values (new.id, new.email, coalesce(new.raw_user_meta_data->>'full_name',''), 'staff')
+  values (new.id, new.email, coalesce(new.raw_user_meta_data->>'full_name',''), 'customer')
   on conflict (id) do update set email = excluded.email;
   return new;
 end;
@@ -108,3 +108,5 @@ for each row execute procedure public.handle_new_user();
 -- IMPORTANT: create your first admin via Supabase Auth, then run this query
 -- after replacing the email. Only do this for an account you control:
 -- update public.profiles set role = 'admin' where email = 'you@yourdomain.com';
+
+-- Customer accounts, cart and wishlist: also run supabase/customer-accounts.sql
