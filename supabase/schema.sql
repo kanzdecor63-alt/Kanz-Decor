@@ -109,4 +109,4 @@ for each row execute procedure public.handle_new_user();
 -- after replacing the email. Only do this for an account you control:
 -- update public.profiles set role = 'admin' where email = 'you@yourdomain.com';
 
--- Customer accounts, cart and wishlist: also run supabase/customer-accounts.sql
+-- Customer accounts, cart and wishlist: also run supabase/customer-setup.sql

@@ -6,12 +6,18 @@ const btn = 'w-full rounded-full bg-gradient-to-r from-golddk to-gold px-6 py-3.
 const Field = ({ label, hint, children }) => (
   <label className="block"><span className="mb-1 block font-sans text-xs font-semibold tracking-wider text-cocoa/70">{label}</span>{children}{hint && <span className="mt-1 block font-sans text-[11px] text-cocoa/50">{hint}</span>}</label>
 );
+export const validMobile = (v = '') => { const d = v.replace(/\D/g, ''); return /^\+?[\d\s().-]+$/.test(v.trim()) && d.length >= 10 && d.length <= 13; };
 export const friendly = (m = '') =>
   /invalid login/i.test(m) ? 'Email or password is incorrect.'
   : /already registered|already been registered/i.test(m) ? 'An account with this email already exists. Please log in.'
-  : /not confirmed/i.test(m) ? 'Please confirm your email first. Check your inbox for the link.'
-  : /rate limit|too many/i.test(m) ? 'Too many attempts. Please wait a minute and try again.'
-  : /fetch|network/i.test(m) ? 'Could not connect. Please check your internet and try again.'
+  : /not confirmed/i.test(m) ? 'Please confirm your email first. Open the link we emailed you, then log in.'
+  : /email rate limit|over_email_send_rate_limit/i.test(m) ? 'Too many sign-up emails were sent recently. Please try again in an hour, or ask the site owner to turn off "Confirm email" in Supabase.'
+  : /rate limit|too many/i.test(m) ? 'Too many attempts. Please wait a few minutes and try again.'
+  : /signups? (not allowed|are disabled|is disabled)|signup is disabled/i.test(m) ? 'New sign-ups are switched off for this website right now.'
+  : /database error saving new user/i.test(m) ? 'Could not save the new account. The site owner needs to run supabase/customer-setup.sql in Supabase.'
+  : /password.*(weak|short|at least)/i.test(m) ? 'Please choose a stronger password (at least 6 characters).'
+  : /invalid.*email|unable to validate email/i.test(m) ? 'Please enter a valid email address.'
+  : /failed to fetch|networkerror|network request failed/i.test(m) ? 'Could not connect. Please check your internet and try again.'
   : m || 'Something went wrong. Please try again.';
 
 function PasswordInput({ value, onChange, autoComplete, placeholder }) {
@@ -32,17 +38,18 @@ export default function AuthForms({ onDone, defaultMode = 'signup', compact = fa
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [info, setInfo] = useState('');
+  const [detail, setDetail] = useState('');
   const set = (k) => (e) => setF((c) => ({ ...c, [k]: e.target.value }));
   const go = (m) => { setMode(m); setError(''); setInfo(''); };
 
   async function submit(e) {
-    e.preventDefault(); setError(''); setInfo('');
+    e.preventDefault(); setError(''); setInfo(''); setDetail('');
     try {
       if (mode === 'signup') {
-        if (!/^\+?[0-9\s-]{10,15}$/.test(f.phone.trim())) throw new Error('Please enter a valid mobile number (10 digits).');
-        if (f.address.trim().length < 8) throw new Error('Please enter your full address.');
-        if (f.password.length < 6) throw new Error('Password must be at least 6 characters.');
-        if (f.password !== f.confirm) throw new Error('Passwords do not match.');
+        if (!validMobile(f.phone)) throw Object.assign(new Error('Please enter a valid mobile number (10 digits).'), { fromServer: false });
+        if (f.address.trim().length < 8) throw Object.assign(new Error('Please enter your full address.'), { fromServer: false });
+        if (f.password.length < 6) throw Object.assign(new Error('Password must be at least 6 characters.'), { fromServer: false });
+        if (f.password !== f.confirm) throw Object.assign(new Error('Passwords do not match.'), { fromServer: false });
       }
       setBusy(true);
       if (mode === 'login') { await signIn(f.email, f.password); onDone?.(); }
@@ -51,7 +58,7 @@ export default function AuthForms({ onDone, defaultMode = 'signup', compact = fa
         if (r.loggedIn) onDone?.();
         else setInfo('Account created! Please open the confirmation link we emailed you, then log in.');
       } else { await resetPassword(f.email); setInfo('If this email has an account, a reset link is on its way.'); }
-    } catch (err) { setError(friendly(err.message)); }
+    } catch (err) { setError(friendly(err.message)); setDetail(err.fromServer === false ? '' : (err.message || '')); }
     finally { setBusy(false); }
   }
 
@@ -74,7 +81,7 @@ export default function AuthForms({ onDone, defaultMode = 'signup', compact = fa
         {mode === 'signup' && <Field label="Address" hint="House / street, city, state and pincode"><textarea required rows="3" value={f.address} onChange={set('address')} autoComplete="street-address" className={input} /></Field>}
         {mode !== 'forgot' && <Field label="Password"><PasswordInput value={f.password} onChange={set('password')} autoComplete={mode === 'login' ? 'current-password' : 'new-password'} /></Field>}
         {mode === 'signup' && <Field label="Confirm password"><PasswordInput value={f.confirm} onChange={set('confirm')} autoComplete="new-password" /></Field>}
-        {error && <p className="font-sans text-sm text-red-700" role="alert">{error}</p>}
+        {error && <div role="alert"><p className="font-sans text-sm text-red-700">{error}</p>{detail && detail !== error && <p className="mt-1 break-words font-sans text-[11px] text-cocoa/50">Details: {detail}</p>}</div>}
         {info && <p className="rounded bg-emerald-50 p-3 font-sans text-sm text-emerald-800" role="status">{info}</p>}
         <button disabled={busy} className={btn}>{busy ? 'Please wait…' : mode === 'login' ? 'Log in' : mode === 'signup' ? 'Create account' : 'Send reset link'}</button>
       </form>

@@ -104,26 +104,15 @@ Nav: Home · Shop · About · Compare · Contact (the old "Collections" menu was
 - `/contact` — WhatsApp card, optional email / phone / address / hours, and the enquiry form (saved to the `enquiries` table). Fill `CONTACT` in `src/store/config.js`; empty values are hidden.
 - `/compare` — side-by-side table for up to 4 products (price, category, best seller, photos, description). Customers add products with **+ Compare** on any product card or product page; the choice is remembered in their browser, and the nav shows a count badge.
 
-## 6e. Customer accounts, cart and wishlist
+## 6e. Customer accounts, profile, cart, wishlist, Customers in admin
 
-**Run `supabase/customer-accounts.sql` in the Supabase SQL Editor BEFORE you publish this version.** The old sign-up trigger gave every new user the `staff` role; the SQL changes new sign-ups to `customer` (staff/admin are still created from Admin -> Team) and creates the cart and wishlist tables. The admin panel also checks the role, so a customer who opens `/admin` sees "No admin access".
+**Run `supabase/customer-setup.sql` once in the Supabase SQL Editor before customers use the site** (it replaces the older customer-accounts.sql and customer-profile.sql and is safe to run again). It makes new sign-ups `customer` (never staff), adds mobile and address to profiles, creates the cart and wishlist tables, repairs accounts that have no profile, and lets admin/staff see Admin -> Customers.
 
-- `/account` — log in, create account (name, phone, email, password), forgot / reset password, edit details, sign out.
-- Cart (`/cart`) and wishlist (`/wishlist`) work for guests (saved in the browser). When a customer logs in they are merged into their account and kept on every device.
-- Cart -> **Send enquiry on WhatsApp** opens WhatsApp with every product, quantity, name, phone and note, and also saves the enquiry in Admin -> Enquiries (subject "Cart enquiry").
-- Supabase -> Authentication -> Providers -> Email: "Confirm email" is on by default (customers must click the link in their email). Turn it off if you want instant sign-up. Under Authentication -> URL Configuration add your site URL (and `http://localhost:5173` for testing) so confirmation and reset links come back to the site.
-
-## 6f. Customer profile, login pop-ups, Customers in admin
-
-Run `supabase/customer-profile.sql` in the Supabase SQL Editor (after `customer-accounts.sql`). It adds `phone` and `address` to profiles, copies sign-up details into the profile, and lets admin/staff read customers.
-
-- **Sign-up form:** name, mobile number, email, address, password, confirm password. The customer is logged in as soon as the account is created. For that, turn OFF Supabase -> Authentication -> Providers -> Email -> "Confirm email". (If it stays on, customers are asked to confirm their email first.)
-- **Login pop-up:** shown (1) when a visitor taps "Send enquiry" in the cart without being logged in, and (2) after viewing 3 different products. The second one can be closed (✕ / "Maybe later") and does not return for 24 hours. Change the number 3 in `src/store/ProductPage.jsx`.
-- **Profile (`/account`):** name, mobile, email, address (editable), cart and wishlist shortcuts, sign out. The WhatsApp cart message includes name, phone and address.
-- **Admin -> Customers:** every registered customer with mobile (call / WhatsApp), email, address, joined date; search and CSV download. The dashboard shows the customer count.
-- The public footer no longer links to the admin. Open `/admin` directly (type the address).
-- The enquiry form was removed from the home page; it is on `/contact`.
-- Footer social links, email, phone, address: fill `SOCIAL` and `CONTACT` in `src/store/config.js`.
+- `/account`: log in, create account (name, mobile, email, address, password, confirm password), forgot password, edit profile. The account is logged in right after it is created.
+- Cart (`/cart`) and wishlist (`/wishlist`) work for guests (saved in the browser) and sync to the account after login. **Send enquiry on WhatsApp** needs login and sends every product, quantity, name, phone and address; the enquiry is also saved in Admin -> Enquiries.
+- Login pop-up: at checkout (required) and after viewing 3 different products (can be closed, returns after 24 hours; change the number 3 in `src/store/ProductPage.jsx`).
+- Supabase -> Authentication -> Providers -> Email: turn OFF **Confirm email** for instant login after sign-up (with it ON, Supabase must send an email, and its free mail service allows only a few emails per hour). Make sure "Allow new users to sign up" is ON. Under URL Configuration add your site URL and `http://localhost:5173`.
+- The public footer does not link to the admin: open `/admin` directly. Footer details: fill `CONTACT` and `SOCIAL` in `src/store/config.js`.
 
 ## 7. Build
 

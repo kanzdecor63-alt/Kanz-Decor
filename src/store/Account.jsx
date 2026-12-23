@@ -4,7 +4,7 @@ import { SiteHeader } from './Layout';
 import { useAuth } from './auth';
 import { useShop } from './shopContext';
 
-import AuthForms, { friendly } from './AuthForms';
+import AuthForms, { friendly, validMobile } from './AuthForms';
 
 const input = 'w-full rounded border border-golddk/30 bg-white px-3 py-3 font-sans text-base text-cocoa outline-none focus:border-golddk sm:py-2.5 sm:text-sm';
 const Field = ({ label, children }) => <label className="block"><span className="mb-1 block font-sans text-xs font-semibold tracking-wider text-cocoa/70">{label}</span>{children}</label>;
@@ -38,7 +38,7 @@ function Profile() {
   const since = user.created_at ? new Date(user.created_at).toLocaleDateString(undefined, { month: 'long', year: 'numeric' }) : '';
   async function save(e) {
     e.preventDefault(); setMsg(''); setError('');
-    if (f.phone.trim() && !/^\+?[0-9\s-]{10,15}$/.test(f.phone.trim())) { setError('Please enter a valid mobile number (10 digits).'); return; }
+    if (f.phone.trim() && !validMobile(f.phone)) { setError('Please enter a valid mobile number (10 digits).'); return; }
     setBusy(true);
     try { await updateProfile(f); setMsg('Profile saved.'); } catch (err) { setError(friendly(err.message)); } finally { setBusy(false); }
   }
