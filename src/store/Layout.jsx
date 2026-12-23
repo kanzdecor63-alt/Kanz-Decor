@@ -39,7 +39,7 @@ const NAV = [['/', 'Home'], ['/shop', 'Shop'], ['/about', 'About'], ['/compare',
 export function SiteHeader({ overlay = false }) {
   const { count } = useCompare();
   const { cartCount, wishCount } = useShop();
-  const { user, name } = useAuth();
+  const { user, name, isTeam } = useAuth();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { pathname, hash } = useLocation();
@@ -81,7 +81,9 @@ export function SiteHeader({ overlay = false }) {
               ? <Link to="/account" aria-label="My profile" title="My profile" className="ml-1 hidden h-10 w-10 place-items-center sm:grid"><span className="grid h-8 w-8 place-items-center rounded-full bg-golddk font-sans text-sm font-semibold text-white ring-2 ring-white/70">{(name || user.email || '?').trim().slice(0, 1).toUpperCase()}</span></Link>
               : <IconLink to="/account" label="Log in / Create account" icon="user" className="hidden sm:grid" />}
           </div>
-          <a href={WA_LINK} target="_blank" rel="noopener" className="whitespace-nowrap rounded-full bg-gradient-to-r from-golddk to-gold px-5 py-2.5 font-sans text-xs font-semibold tracking-widest text-white shadow-md shadow-gold/40 ring-1 ring-white/60 transition hover:brightness-110">ENQUIRE</a>
+          {isTeam
+            ? <a href="/admin" className="whitespace-nowrap rounded-full bg-gradient-to-r from-golddk to-gold px-5 py-2.5 font-sans text-xs font-semibold tracking-widest text-white shadow-md shadow-gold/40 ring-1 ring-white/60 transition hover:brightness-110">DASHBOARD</a>
+            : <a href={WA_LINK} target="_blank" rel="noopener" className="whitespace-nowrap rounded-full bg-gradient-to-r from-golddk to-gold px-5 py-2.5 font-sans text-xs font-semibold tracking-widest text-white shadow-md shadow-gold/40 ring-1 ring-white/60 transition hover:brightness-110">ENQUIRE</a>}
           <button type="button" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)} className="rounded-full border border-golddk/40 p-2 text-cocoa md:hidden">
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">{open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}</svg>
           </button>
@@ -95,6 +97,7 @@ export function SiteHeader({ overlay = false }) {
           <div className="my-2 border-t border-golddk/20" />
           <Link to="/wishlist" className="flex items-center py-2">Wishlist{badge(wishCount)}</Link>
           <Link to="/cart" className="flex items-center py-2">Cart{badge(cartCount)}</Link>
+          {isTeam && <a href="/admin" className="flex items-center py-2 font-semibold text-golddk">Dashboard</a>}
           <Link to="/account" className="flex items-center py-2">{user ? `My account${name ? ' (' + name.split(' ')[0] + ')' : ''}` : 'Login / Sign up'}</Link>
         </div>
       )}

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import {
   LayoutDashboard, Package, Inbox, Users, UserRound, LogOut, Search, Plus, Pencil, Trash2,
   CheckCircle2, Clock3, MessageCircle, Mail, X, Menu, RefreshCw, AlertCircle,
-  ExternalLink, Sparkles, ChevronRight, Eye, EyeOff, ImagePlus, Loader2, Star
+  ExternalLink, ArrowLeft, Sparkles, ChevronRight, Eye, EyeOff, ImagePlus, Loader2, Star
 } from 'lucide-react'
 import { supabase } from './lib/supabase'
 import { uploadProductImage, removeProductImage } from './lib/productImages'
@@ -227,7 +227,7 @@ function App() {
       </div>
       <div className="mb-3 px-3 text-[10px] font-bold uppercase tracking-[.22em] text-stone-400">Workspace</div>
       <nav className="space-y-1">{nav.map(item=><button key={item.name} onClick={()=>{setTab(item.name);setFilter('All');setSearch('');setMobileNav(false)}} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold transition ${tab===item.name?'bg-cocoa text-white shadow-sm':'text-stone-600 hover:bg-ivory hover:text-cocoa'}`}><item.icon size={18}/>{item.name}{item.name==='Enquiries'&&enquiries.filter(e=>e.status==='New').length>0&&<span className="ml-auto rounded-full bg-gold px-2 py-0.5 text-xs text-white">{enquiries.filter(e=>e.status==='New').length}</span>}</button>)}</nav>
-      <div className="mt-auto rounded-2xl bg-ivory p-4"><div className="mb-2 flex items-center gap-2 text-sm font-semibold"><Sparkles size={16} className="text-gold"/> Your storefront</div><p className="mb-3 text-xs leading-5 text-stone-500">Manage products and keep every website enquiry organised.</p><button onClick={()=>window.open('https://kanzdecor.com','_blank')} className="flex items-center gap-1 text-xs font-bold text-golddk">Visit website <ExternalLink size={13}/></button></div>
+      <div className="mt-auto rounded-2xl bg-ivory p-4"><div className="mb-2 flex items-center gap-2 text-sm font-semibold"><Sparkles size={16} className="text-gold"/> Your storefront</div><p className="mb-3 text-xs leading-5 text-stone-500">Manage products, customers and every website enquiry.</p><a href="/" className="flex w-full items-center justify-center gap-2 rounded-xl bg-cocoa px-3 py-2.5 text-xs font-semibold text-white transition hover:bg-golddk"><ArrowLeft size={14}/> Back to site</a></div>
       <button onClick={signOut} className="mt-4 flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-semibold text-stone-500 hover:bg-red-50 hover:text-red-700"><LogOut size={18}/> Sign out</button>
     </aside>
     <main className="min-w-0 flex-1">

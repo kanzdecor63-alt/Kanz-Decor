@@ -8,6 +8,7 @@ export function AuthProvider({ children }) {
   const [ready, setReady] = useState(!supabase);
   const [recovery, setRecovery] = useState(false);
   const [prompt, setPrompt] = useState(null); // login pop-up: { reason, onDone }
+  const [role, setRole] = useState(null); // 'admin' | 'staff' | 'customer' | null
 
   useEffect(() => {
     if (!supabase) return;
@@ -19,6 +20,13 @@ export function AuthProvider({ children }) {
     });
     return () => subscription.unsubscribe();
   }, []);
+
+  useEffect(() => {
+    if (!supabase || !user) { setRole(null); return; }
+    let live = true;
+    supabase.from('profiles').select('role').eq('id', user.id).maybeSingle().then(({ data }) => { if (live) setRole(data?.role || 'customer'); });
+    return () => { live = false; };
+  }, [user?.id]);
 
   const signUp = useCallback(async ({ name, phone, email, address, password }) => {
     if (!supabase) throw new Error('Accounts are not configured yet.');
@@ -64,9 +72,9 @@ export function AuthProvider({ children }) {
   const finishAuth = useCallback(() => setPrompt((cur) => { if (cur?.onDone) setTimeout(cur.onDone, 0); return null; }), []);
 
   const value = useMemo(() => ({
-    user, ready, recovery, prompt, openAuth, closeAuth, finishAuth, signUp, signIn, signOut, resetPassword, updateProfile, setNewPassword,
+    user, ready, recovery, prompt, role, isTeam: role === 'admin' || role === 'staff', openAuth, closeAuth, finishAuth, signUp, signIn, signOut, resetPassword, updateProfile, setNewPassword,
     name: user?.user_metadata?.full_name || '', phone: user?.user_metadata?.phone || '', address: user?.user_metadata?.address || '',
-  }), [user, ready, recovery, prompt, openAuth, closeAuth, finishAuth, signUp, signIn, signOut, resetPassword, updateProfile, setNewPassword]);
+  }), [user, ready, recovery, prompt, role, openAuth, closeAuth, finishAuth, signUp, signIn, signOut, resetPassword, updateProfile, setNewPassword]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 
